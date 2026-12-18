@@ -1,0 +1,35 @@
+{
+  "name": "retail-admin-demo",
+  "private": true,
+  "type": "module",
+  "description": "零售后台演示：商品维护、库存巡检、库存调整（幂等、冲突、结果未知核实），独立安装 vue-schema-admin。",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env scripts/run.mjs dev",
+    "start": "node --env-file-if-exists=.env scripts/run.mjs start",
+    "api": "node --env-file-if-exists=.env server.ts",
+    "check": "vsa check",
+    "build": "vsa build",
+    "typecheck": "vue-tsc --noEmit",
+    "reset": "node --env-file-if-exists=.env scripts/reset.ts",
+    "test:k08": "node test/k08.mjs",
+    "test:k07": "node test/k07.mjs"
+  },
+  "dependencies": {
+    "@lh199.123/vue-schema-admin": "file:vendor/lh199.123-vue-schema-admin-0.1.0-alpha.1.tgz",
+    "@vitejs/plugin-vue": "6.1.1",
+    "element-plus": "2.14.9",
+    "fastify": "5.12.9",
+    "vite": "8.4.3",
+    "vue": "3.5.47",
+    "vue-router": "4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "typescript": "5.9.3",
+    "vue-tsc": "3.4.1"
+  }
+}
