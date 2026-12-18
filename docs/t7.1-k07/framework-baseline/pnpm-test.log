@@ -1,0 +1,77 @@
+
+> @lh199.123/vue-schema-admin@0.1.0-alpha.1 test /Users/leon/Desktop/Vue-Schema-Admin-Workspace/vue-schema-admin
+> vitest run
+
+
+ RUN  v5.1.2 /Users/leon/Desktop/Vue-Schema-Admin-Workspace/vue-schema-admin
+
+ ✓ test/server/load-model.test.ts (6 tests) 251ms
+ ✓ test/pages/request.test.ts (13 tests) 52ms
+ ✓ test/core/project.test.ts (12 tests) 38ms
+ ✓ test/core/form-query.test.ts (10 tests) 56ms
+ ✓ test/core/format.test.ts (14 tests) 22ms
+ ✓ test/core/compile.test.ts (13 tests) 20ms
+ ✓ test/core/access.test.ts (7 tests) 41ms
+ ✓ test/pages/query-contract.test.ts (22 tests) 17ms
+ ✓ test/core/scene.test.ts (23 tests) 13ms
+ ✓ test/core/entries.test.ts (5 tests) 17ms
+stderr | test/pages/session.test.ts > 身份就绪 > 未登录与格式错误的会话分别进入 anonymous 与 error
+[vsa] 读取会话失败 TypeError: [vsa] session.load 返回的会话格式不正确：缺少 user.id 或 user.name
+    at fail (/Users/leon/Desktop/Vue-Schema-Admin-Workspace/vue-schema-admin/app/pages/common/auth.ts:67:36)
+    at assertSessionInfo (/Users/leon/Desktop/Vue-Schema-Admin-Workspace/vue-schema-admin/app/pages/common/auth.ts:71:126)
+    at Object.load (/Users/leon/Desktop/Vue-Schema-Admin-Workspace/vue-schema-admin/app/pages/store/session.ts:107:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/leon/Desktop/Vue-Schema-Admin-Workspace/vue-schema-admin/test/pages/session.test.ts:63:5
+    at async file:///Users/leon/Desktop/Vue-Schema-Admin-Workspace/vue-schema-admin/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20
+
+stderr | test/pages/session.test.ts > 切换工作区（六步） > 6. 宿主拒绝：给出失败状态；可退回原工作区，也可重试
+[vsa] 切换到工作区「华南」失败 Error: 没有华南的权限
+    at /Users/leon/Desktop/Vue-Schema-Admin-Workspace/vue-schema-admin/test/pages/session.test.ts:126:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///Users/leon/Desktop/Vue-Schema-Admin-Workspace/vue-schema-admin/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20
+
+stderr | test/pages/session.test.ts > 切换工作区（六步） > 6. 宿主拒绝：给出失败状态；可退回原工作区，也可重试
+[vsa] 切换到工作区「华南」失败 Error: 网络中断
+    at /Users/leon/Desktop/Vue-Schema-Admin-Workspace/vue-schema-admin/test/pages/session.test.ts:137:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///Users/leon/Desktop/Vue-Schema-Admin-Workspace/vue-schema-admin/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20
+
+ ✓ test/pages/session.test.ts (10 tests) 21ms
+ ✓ test/core/rules.test.ts (8 tests) 27ms
+ ✓ test/core/config.test.ts (11 tests) 9ms
+ ✓ test/core/define-types.test.ts (2 tests) 2ms
+ ✓ test/build/config.test.ts (3 tests) 5ms
+ ✓ test/build/cli-api.test.ts (2 tests) 3ms
+ ✓ test/pages/shell.test.ts (6 tests) 477ms
+ ✓ test/server/server.test.ts (18 tests) 5302ms
+   ✓ K06：业务目录接好控制器、服务、校验与中间件 (8)
+     ✓ 七类 loader 按固定顺序执行：config 先于一切，service 先于 controller 319ms
+     ✓ 真实监听：客户端断开后取消在途请求并执行清理；close 后扩展按逆序释放 4136ms
+ ✓ test/pages/detail.test.ts (10 tests) 684ms
+stderr | test/pages/resource-view.test.ts > createAdminApp + resource-view > 找不到挂载点时报错并写明选择器
+[vsa] 后台没有启动，发现 1 处定义错误：
+
+[VSA_E_MISSING_KEY] model/
+  没有找到任何资源模型
+  修复：新建 model/<资源>/model.ts 并默认导出 defineResource({ ... })
+
+ ✓ test/pages/resource-view.test.ts (7 tests) 851ms
+   ✓ createAdminApp + resource-view (7)
+     ✓ 翻页写入地址并按新页码请求 334ms
+ ✓ test/pages/runtime.test.ts (11 tests) 1747ms
+   ✓ 生命周期（T4.1） (5)
+     ✓ 连续挂载卸载 30 次：监听与注册全部释放 1142ms
+ ✓ test/pages/components.test.ts (16 tests) 2439ms
+   ✓ 列表（T5.1） (6)
+     ✓ D01：页码协议与 offset/limit 协议，43 条每页 20 都显示 3 页 453ms
+   ✓ 可访问性与挂载（T5.5、N12） (3)
+     ✓ N12：宿主有主题、弹层与拦截器，反复挂载 30 次后不残留节点、监听与样式 841ms
+
+ Test Files  22 passed (22)
+      Tests  229 passed (229)
+   Start at  11:34:49
+   Duration  7.65s (transform 48%, tests 31%, import 16%, environment 6%)
+
+    Isolate  22 workers spawned · ~193ms startup each (spawn + environment, per file)
+             at least ~413ms faster with isolate: false — reuses workers across files instead of one per file
+

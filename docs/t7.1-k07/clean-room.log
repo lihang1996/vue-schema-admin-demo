@@ -1,0 +1,91 @@
+# K07 干净目录验证
+date: 2026-12-18 11:50:06 +0800
+clean: /var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-k07.Uj7wZACzwM/vue-schema-admin-demo
+node: v22.15.0  npm: 10.9.2
+profile: /tmp/vsa-t71/deny-workspace.sb
+profile-content: ; K07 隔离：禁止读取整个 Vue-Schema-Admin-Workspace（框架源码与 Demo 原件都在其中），其余保持默认。 (version 1) (allow default) (deny file-read* (subpath "/Users/leon/Desktop/Vue-Schema-Admin-Workspace")) 
+copied-files: ./.env.example ./.gitignore ./.nvmrc ./app/api/product.ts ./app/main.ts ./config/config.default.ts ./model/product/model.ts ./package-lock.json ./package.json ./scripts/check-isolation.mjs ./tsconfig.json ./vendor/lh199.123-vue-schema-admin-0.1.0-alpha.1.tgz 
+
+$ /bin/cat /Users/leon/Desktop/Vue-Schema-Admin-Workspace/vue-schema-admin/package.json
+cat: /Users/leon/Desktop/Vue-Schema-Admin-Workspace/vue-schema-admin/package.json: Operation not permitted
+[exit=1] 沙箱内读取框架源码（应被拒绝）（0s）
+
+$ /bin/ls /Users/leon/Desktop/Vue-Schema-Admin-Workspace
+ls: /Users/leon/Desktop/Vue-Schema-Admin-Workspace: Operation not permitted
+[exit=1] 沙箱内列出工作区（应被拒绝）（0s）
+
+$ npm ci --no-audit --no-fund
+
+added 61 packages in 2s
+[exit=0] npm ci（按锁文件安装，框架包只来自 vendor tgz）（3s）
+
+$ npm run check:isolation
+
+> vue-schema-admin-demo@0.0.0 check:isolation
+> node scripts/check-isolation.mjs
+
+通过  仓库里有 package-lock.json
+通过  锁文件里只有一个框架包，清单与锁文件都指向 vendor/ 里的同一个 tgz
+通过  tgz 的 SHA-512 与锁文件 integrity 一致
+        vendor/lh199.123-vue-schema-admin-0.1.0-alpha.1.tgz  192143 字节  SHA-256 4631a89d467f89337ae712b30c001e10bb227e9e693c439288977a153dfdb74e
+通过  框架包是 node_modules 里的真实目录，不经过软链，也不在仓库外
+通过  已安装的框架包与 vendor tgz 逐文件一致
+通过  依赖树里 vue、vue-router、element-plus 各一份
+通过  依赖树里的 fastify 与清单一致（纯前端不安装）
+通过  node_modules 里的软链都是仓库内的相对链接
+通过  公开入口与样式从项目根目录都解析到已安装的框架包
+通过  vsa 从框架包目录向上能找到 vue、vue-router、element-plus、vite 与 Vue 插件
+通过  清单、锁文件、tsconfig 与源码里没有 link:、workspace:、绝对路径或指向框架源码的写法
+通过  源码只从公开入口导入框架，不深入包内部
+通过  没有路径别名，也没有 vite.config.*（vsa 使用框架生成的配置）
+通过  框架包与构建产物里没有本机绝对路径（没有把源码路径带进来）
+
+接入约束检查：14 项，全部通过
+[exit=0] 接入约束检查（安装后）（0s）
+
+$ npx vsa check
+[vsa] 检查：1 个资源（商品），未发现定义错误
+[exit=0] vsa check（2s）
+
+$ npx tsc --noEmit
+[exit=0] 类型检查（1s）
+
+$ npx vsa build
+[vsa] 构建前检查：1 个资源（商品），未发现定义错误
+vite v8.4.3 building client environment for production...
+transforming...
+✓ 1604 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.20 kB │ gzip:   0.59 kB
+dist/assets/index-Cft0OoHw.css   86.72 kB │ gzip:  33.37 kB
+dist/assets/index-CCAhU9gH.js   449.83 kB │ gzip: 155.79 kB
+
+✓ built in 781ms
+[vsa] 构建完成：/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-k07.Uj7wZACzwM/vue-schema-admin-demo/dist（部署路径 /admin/）
+[exit=0] 生产构建（1s）
+
+$ npm run check:isolation
+
+> vue-schema-admin-demo@0.0.0 check:isolation
+> node scripts/check-isolation.mjs
+
+通过  仓库里有 package-lock.json
+通过  锁文件里只有一个框架包，清单与锁文件都指向 vendor/ 里的同一个 tgz
+通过  tgz 的 SHA-512 与锁文件 integrity 一致
+        vendor/lh199.123-vue-schema-admin-0.1.0-alpha.1.tgz  192143 字节  SHA-256 4631a89d467f89337ae712b30c001e10bb227e9e693c439288977a153dfdb74e
+通过  框架包是 node_modules 里的真实目录，不经过软链，也不在仓库外
+通过  已安装的框架包与 vendor tgz 逐文件一致
+通过  依赖树里 vue、vue-router、element-plus 各一份
+通过  依赖树里的 fastify 与清单一致（纯前端不安装）
+通过  node_modules 里的软链都是仓库内的相对链接
+通过  公开入口与样式从项目根目录都解析到已安装的框架包
+通过  vsa 从框架包目录向上能找到 vue、vue-router、element-plus、vite 与 Vue 插件
+通过  清单、锁文件、tsconfig 与源码里没有 link:、workspace:、绝对路径或指向框架源码的写法
+通过  源码只从公开入口导入框架，不深入包内部
+通过  没有路径别名，也没有 vite.config.*（vsa 使用框架生成的配置）
+通过  框架包与构建产物里没有本机绝对路径（没有把源码路径带进来）
+通过  构建页面引用的脚本与样式都在 dist/ 里，样式挂在 .vsa-app 上且没有全局规则
+
+接入约束检查：15 项，全部通过
+[exit=0] 接入约束检查（构建后，含 dist）（0s）

@@ -1,0 +1,4 @@
+$ sandbox-exec -f /tmp/vsa-t71/deny-workspace.sb npx vsa dev --port 5181
+[vsa] 启动检查：1 个资源（商品），未发现定义错误
+  ➜  Local:   http://localhost:5181/admin/
+11:53:22 AM [vite] (client) dependencies optimized: @lh199.123/vue-schema-admin, @lh199.123/vue-schema-admin/pages

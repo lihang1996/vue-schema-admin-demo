@@ -1,0 +1,4 @@
+cwd: /private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-k07.Uj7wZACzwM/vue-schema-admin-demo
+node v22.15.0 npm 10.9.2
+$ sandbox-exec -f /tmp/vsa-t71/deny-workspace.sb npx vsa preview --port 4181
+  ➜  Local:   http://localhost:4181/admin/

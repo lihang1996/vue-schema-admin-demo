@@ -1,0 +1,19 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": ["vite/client"]
+  },
+  "include": [
+    "app/main.ts",
+    "app/api/**/*.ts",
+    "app/panels/**/*.vue",
+    "app/pages/**/*.ts",
+    "app/session.ts",
+    "app/lib/**/*.ts",
+    "model/**/*.ts",
+    "shared/**/*.ts",
+    "test/ui/**/*.ts",
+    "vitest.config.ts"
+  ]
+}

@@ -1,0 +1,142 @@
+# T7.2 隔离复核
+date: 2026-12-18 14:44:04 +0800
+clean: <tmp>/vsa-t72.fUJsuJpgAQ/vue-schema-admin-demo
+node: v24.14.0  npm: 11.9.0
+profile-content: ; T7.2 隔离复核：禁止读取整个 Vue-Schema-Admin-Workspace（框架源码与 Demo 原件都在其中），其余保持默认。 (version 1) (allow default) (deny file-read* (subpath "<workspace>")) 
+copied-files: ./.env.example ./.gitignore ./.nvmrc ./README.md ./app/api/product.ts ./app/controller/auth.ts ./app/controller/operation.ts ./app/controller/product.ts ./app/create-app.ts ./app/extend/store.ts ./app/lib/api.ts ./app/lib/pending.ts ./app/main.ts ./app/middleware/auth.ts ./app/panels/adjust-stock.vue ./app/panels/stock-bar.vue ./app/panels/stock-ledger.vue ./app/router-schema/auth-login.ts ./app/router-schema/auth-workspace.ts ./app/router-schema/operation-params.ts ./app/router-schema/product-adjust.ts ./app/router-schema/product-create.ts ./app/router-schema/product-id.ts ./app/router-schema/product-list.ts ./app/router-schema/product-patch.ts ./app/router-schema/product-remove.ts ./app/router-schema/product-status.ts ./app/router-schema/stock-alerts.ts ./app/router/api.ts ./app/service/auth.ts ./app/service/product.ts ./app/session.ts ./config/config.default.ts ./config/config.local.ts ./docs/t7.1-k07/README.md ./docs/t7.1-k07/clean-room.log ./docs/t7.1-k07/clean-room.sh ./docs/t7.1-k07/consumer-report-node22.15.0.json ./docs/t7.1-k07/consumer-report-node24.14.0.json ./docs/t7.1-k07/deny-workspace.sb ./docs/t7.1-k07/dev.log ./docs/t7.1-k07/framework-baseline/pnpm-build.log ./docs/t7.1-k07/framework-baseline/pnpm-lint.log ./docs/t7.1-k07/framework-baseline/pnpm-test.log ./docs/t7.1-k07/framework-baseline/pnpm-typecheck.log ./docs/t7.1-k07/isolation-check-in-demo.log ./docs/t7.1-k07/pack.log ./docs/t7.1-k07/preview.log ./docs/t7.1-k07/screenshots/01-preview-light-1440.png ./docs/t7.1-k07/screenshots/02-preview-dark-1440.png ./docs/t7.1-k07/screenshots/03-preview-light-filter-1440.png ./docs/t7.1-k07/screenshots/04-dev-light-1440.png ./docs/t7.1-k07/tgz-manifest.txt ./docs/t7.1-k07/verify-consumers-node22.15.0.log ./docs/t7.1-k07/verify-consumers-node24.14.0.log ./docs/t7.2-k08/screenshots/01-login.png ./docs/t7.2-k08/screenshots/02-list-supervisor-east.png ./docs/t7.2-k08/screenshots/03-stock-check-view.png ./docs/t7.2-k08/screenshots/04-adjust-dialog-preview.png ./docs/t7.2-k08/screenshots/05-after-confirm-list.png ./docs/t7.2-k08/screenshots/06-detail-ledger.png ./docs/t7.2-k08/screenshots/07-adjust-conflict.png ./docs/t7.2-k08/screenshots/08-adjust-conflict-rebased.png ./docs/t7.2-k08/screenshots/09-adjust-unknown-result.png ./docs/t7.2-k08/screenshots/10-adjust-verified.png ./docs/t7.2-k08/screenshots/11-ledger-verified-tag.png ./docs/t7.2-k08/screenshots/12-workspace-south-detail.png ./docs/t7.2-k08/screenshots/13-list-operator-east.png ./docs/t7.2-k08/screenshots/14-edit-operator.png ./docs/t7.2-k08/screenshots/15-edit-supervisor.png ./docs/t7.2-k08/screenshots/16-detail-after-style-fix.png ./model/product/model.ts ./model/product/view/stock-check.ts ./package-lock.json ./package.json ./public/login.html ./scripts/check-isolation.mjs ./scripts/data.ts ./serve.ts ./server/faults.ts ./server/identity.ts ./server/json-file.ts ./server/queries.ts ./server/schema-parts.ts ./server/seed.ts ./shared/contract.ts ./test/helpers/demo.ts ./test/helpers/node-fetch.ts ./test/server/k08.test.ts ./test/ui/entry.test.ts ./test/ui/helpers/app.ts ./test/ui/k08.test.ts ./tsconfig.base.json ./tsconfig.json ./tsconfig.server.json ./vendor/lh199.123-vue-schema-admin-0.1.0-alpha.1.tgz ./vitest.config.ts 
+
+$ /bin/cat <workspace>/vue-schema-admin/package.json
+cat: <workspace>/vue-schema-admin/package.json: Operation not permitted
+[exit=1] 沙箱内读取框架源码（应被拒绝）（0s）
+
+$ npm ci --no-audit --no-fund
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'abbrev@5.0.0',
+npm warn EBADENGINE   required: { node: '^22.22.2 || ^24.15.0 || >=26.0.0' },
+npm warn EBADENGINE   current: { node: 'v24.14.0', npm: '11.9.0' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'nopt@10.0.1',
+npm warn EBADENGINE   required: { node: '^22.22.2 || ^24.15.0 || >=26.0.0' },
+npm warn EBADENGINE   current: { node: 'v24.14.0', npm: '11.9.0' }
+npm warn EBADENGINE }
+npm warn deprecated glob@13.0.7: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+
+added 169 packages in 25s
+[exit=0] npm ci（按锁文件安装，框架包只来自 vendor tgz）（24s）
+
+$ npx vsa check
+[vsa] 检查：1 个资源（商品），未发现定义错误
+[exit=0] vsa check（13s）
+
+$ npm run typecheck
+
+> vue-schema-admin-demo@0.0.0 typecheck
+> vue-tsc -p tsconfig.json && tsc -p tsconfig.server.json
+
+[exit=0] 类型检查（浏览器侧 + 服务端）（22s）
+
+$ npm test
+
+> vue-schema-admin-demo@0.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 /private<tmp>/vsa-t72.fUJsuJpgAQ/vue-schema-admin-demo
+
+ ✓ test/ui/entry.test.ts (4 tests) 17ms
+ ✓ test/server/k08.test.ts (22 tests) 15167ms
+   ✓ K08 · 正常与阈值 (5)
+     ✓ 华东 P-1001 库存 12、版本 7，减少 3 后为 9、版本 8，写入一条流水与一份回执 1303ms
+     ✓ 只有启用的商品才计数：停用的 P-1003 与草稿 P-1007 库存更低，但不计入 758ms
+     ✓ 库存巡检视图的默认条件由服务端加上，并与用户筛选取交集 615ms
+     ✓ 库存不足时拒绝，库存、流水与回执都不变 768ms
+     ✓ 参数不合法在进入业务之前就被拒绝：缺原因、数量为 0、缺操作标识、非法页长、未知排序字段 904ms
+   ✓ K08 · 幂等与冲突 (5)
+     ✓ 同键同内容并发 5 次：只扣一次，只有一条流水，全部返回同一份回执 716ms
+     ✓ 同键同内容串行重放：返回第一次的回执，不重复扣减 563ms
+     ✓ 同键改内容被拒，库存不变 632ms
+     ✓ 新键用旧版本 7 返回 409，并带上最新记录 555ms
+     ✓ 两个新键同时用版本 7：只有一方成功 565ms
+   ✓ K08 · 权限与隔离 (6)
+     ✓ 未登录 401；登录后缺少工作区请求头 400 543ms
+     ✓ 主管无改价权：改售价被拒并定位到字段，改名称可以 616ms
+     ✓ 运营无直接扣库存权限：调整库存 403，通过局部更新提交库存 400 602ms
+     ✓ 跨区读取、写入、核实分别鉴权：运营不属于华南，三种请求都被拒绝 542ms
+     ✓ 同编号在两个工作区互不相干：华南的调整不影响华东，回执也只在所属工作区可查 580ms
+     ✓ 主管在华南不能改名称：同一角色在不同工作区的能力不同 735ms
+   ✓ K08 · 结果未知与重启 (2)
+     ✓ 提交落库后丢弃响应：客户端得到网络错误，服务端已有 9 / 8 与回执；过程中不重置数据 659ms
+     ✓ 重启后库存、版本、计数、流水与回执一致；过程中没有重置数据 1136ms
+   ✓ 商品管理接口 (4)
+     ✓ 新建的商品是草稿、版本 1；名称重复 409；没有新建能力的主管被拒 574ms
+     ✓ 局部更新带版本：版本过期 409 并带最新记录；只提交改过的字段 638ms
+     ✓ 启停与删除：状态只能通过启停改变，只有草稿能删除 572ms
+     ✓ 列表：排序白名单、分页，以及名称、状态、价格与库存区间筛选 587ms
+ ✓ test/ui/k08.test.ts (11 tests) 18708ms
+   ✓ 调整库存面板 (3)
+     ✓ 预览后确认：12 → 9、版本 7 → 8，只提交一次，详情与流水同步 1144ms
+     ✓ 调整后不能是负数：确认按钮不可用，也不发请求 687ms
+     ✓ 被明确拒绝（422）：显示服务端给的原因，不进入结果未确认，修改后可以重试 753ms
+   ✓ 版本冲突 (1)
+     ✓ 显示最新库存与版本，保留已填内容；按最新库存重新预览，期间不重复提交 801ms
+   ✓ 结果未确认 (4)
+     ✓ 连接被切断：标记结果尚未确认且不重放，按原操作标识核实成功，流水标注已核实 802ms
+     ✓ 选择稍后处理：提醒留在详情侧列，从侧列重新核实 6815ms
+     ✓ 网关返回 502（上游断开被代理转成错误状态）：同样按结果未确认处理 389ms
+     ✓ 请求根本没有到达服务端：核实确认没有记录后，才允许用同一个操作标识重新提交 416ms
+   ✓ 权限与工作区 (3)
+     ✓ 主管：编辑时售价只读并写明所需能力，没有新建与删除入口 6340ms
+
+ Test Files  3 passed (3)
+      Tests  37 passed (37)
+   Start at  14:45:05
+   Duration  29.37s (tests 76%, transform 19%, import 4%, environment 2%)
+
+[exit=0] 自动化测试（拉起真实接口服务进程）（31s）
+
+$ npm run build
+
+> vue-schema-admin-demo@0.0.0 build
+> vsa build
+
+[vsa] 构建前检查：1 个资源（商品），未发现定义错误
+vite v8.4.3 building client environment for production...
+transforming...
+✓ 1620 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.20 kB │ gzip:   0.59 kB
+dist/assets/index-M3LcnnSW.css   89.66 kB │ gzip:  33.30 kB
+dist/assets/index-DXgQbfxN.js   477.79 kB │ gzip: 164.08 kB
+
+✓ built in 855ms
+[vsa] 构建完成：/private<tmp>/vsa-t72.fUJsuJpgAQ/vue-schema-admin-demo/dist（部署路径 /admin/）
+[exit=0] 生产构建（1s）
+
+$ npm run check:isolation
+
+> vue-schema-admin-demo@0.0.0 check:isolation
+> node scripts/check-isolation.mjs
+
+通过  仓库里有 package-lock.json
+通过  锁文件里只有一个框架包，清单与锁文件都指向 vendor/ 里的同一个 tgz
+通过  tgz 的 SHA-512 与锁文件 integrity 一致
+        vendor/lh199.123-vue-schema-admin-0.1.0-alpha.1.tgz  192143 字节  SHA-256 4631a89d467f89337ae712b30c001e10bb227e9e693c439288977a153dfdb74e
+通过  框架包是 node_modules 里的真实目录，不经过软链，也不在仓库外
+通过  已安装的框架包与 vendor tgz 逐文件一致
+通过  依赖树里 vue、vue-router、element-plus 各一份
+通过  依赖树里的 fastify 与清单一致（只在接入接口服务时安装）
+通过  node_modules 里的软链都是仓库内的相对链接
+通过  公开入口与样式从项目根目录都解析到已安装的框架包
+通过  vsa 从框架包目录向上能找到 vue、vue-router、element-plus、vite 与 Vue 插件
+通过  清单、锁文件、tsconfig 与源码里没有 link:、workspace:、绝对路径或指向框架源码的写法
+通过  源码只从公开入口导入框架，不深入包内部
+通过  浏览器侧代码不引入服务端入口、Fastify、Node 模块或服务端文件；服务端代码不引入页面入口、样式或浏览器侧文件
+通过  没有路径别名，也没有 vite.config.*（vsa 使用框架生成的配置）
+通过  框架包与构建产物里没有本机绝对路径（没有把源码路径带进来）
+通过  构建页面引用的脚本与样式都在 dist/ 里，样式挂在 .vsa-app 上并带设计令牌，没有全局规则
+通过  浏览器产物里没有服务端配置、口令摘要或签名代码
+
+接入约束检查：17 项，全部通过
+[exit=0] 接入约束检查（含 dist）（1s）
