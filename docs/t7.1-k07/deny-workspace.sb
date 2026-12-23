@@ -1,4 +1,0 @@
-; K07 隔离：禁止读取整个 Vue-Schema-Admin-Workspace（框架源码与 Demo 原件都在其中），其余保持默认。
-(version 1)
-(allow default)
-(deny file-read* (subpath "/Users/leon/Desktop/Vue-Schema-Admin-Workspace"))

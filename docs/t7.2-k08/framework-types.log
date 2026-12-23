@@ -1,4 +1,0 @@
-
-> @lh199.123/vue-schema-admin@0.1.0-alpha.1 typecheck <workspace>/vue-schema-admin
-> tsc -p tsconfig.core.json && tsc -p tsconfig.node.json && vue-tsc -p tsconfig.pages.json
-
