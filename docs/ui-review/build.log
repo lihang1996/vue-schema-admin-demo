@@ -1,0 +1,15 @@
+> vue-schema-admin-demo@0.0.0 build
+> vsa build
+
+[vsa] 构建前检查：1 个资源（商品），未发现定义错误
+vite v8.4.3 building client environment for production...
+transforming...
+✓ 1621 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.20 kB │ gzip:   0.59 kB
+dist/assets/index-CFn7uvwQ.css   91.49 kB │ gzip:  33.62 kB
+dist/assets/index-Bv9nJvOM.js   479.39 kB │ gzip: 165.03 kB
+
+✓ built in 275ms
+[vsa] 构建完成：<workspace>/vue-schema-admin-demo/dist（部署路径 /admin/）

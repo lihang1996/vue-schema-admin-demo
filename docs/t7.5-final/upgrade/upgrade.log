@@ -1,0 +1,407 @@
+
+$ npm install --no-audit --no-fund
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.1-原包-换文件名
+added 60 packages in 5s
+[exit 0]
+
+$ npx vsa build
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.1-原包-换文件名
+[vsa] 构建前检查：1 个资源（供应商），未发现定义错误
+vite v8.4.3 building client environment for production...
+transforming...
+✓ 1604 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.18 kB │ gzip:   0.57 kB
+dist/assets/index-Cft0OoHw.css   86.72 kB │ gzip:  33.37 kB
+dist/assets/index-ICqKp9zE.js   450.34 kB │ gzip: 155.99 kB
+
+✓ built in 729ms
+[vsa] 构建完成：/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.1-原包-换文件名/dist（部署路径 /admin/）
+[exit 0]
+
+$ npm install --no-audit --no-fund
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.1-原包-换文件名
+added 1 package, and changed 1 package in 664ms
+[exit 0]
+
+$ npx vsa check
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.1-原包-换文件名
+[vsa] 检查：1 个资源（供应商），未发现定义错误
+[exit 0]
+
+$ npx vsa build
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.1-原包-换文件名
+[vsa] 构建前检查：1 个资源（供应商），未发现定义错误
+vite v8.4.3 building client environment for production...
+transforming...
+✓ 1604 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.18 kB │ gzip:   0.57 kB
+dist/assets/index-BcqpGMxA.css   86.80 kB │ gzip:  33.39 kB
+dist/assets/index-Dz7Mp5ML.js   449.97 kB │ gzip: 156.17 kB
+
+✓ built in 165ms
+[vsa] 构建完成：/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.1-原包-换文件名/dist（部署路径 /admin/）
+[exit 0]
+
+$ npm install --no-audit --no-fund
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.1-原包-文件名不变只换内容
+added 60 packages in 3s
+[exit 0]
+
+$ npx vsa build
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.1-原包-文件名不变只换内容
+[vsa] 构建前检查：1 个资源（供应商），未发现定义错误
+vite v8.4.3 building client environment for production...
+transforming...
+✓ 1604 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.18 kB │ gzip:   0.57 kB
+dist/assets/index-Cft0OoHw.css   86.72 kB │ gzip:  33.37 kB
+dist/assets/index-ICqKp9zE.js   450.34 kB │ gzip: 155.99 kB
+
+✓ built in 602ms
+[vsa] 构建完成：/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.1-原包-文件名不变只换内容/dist（部署路径 /admin/）
+[exit 0]
+
+$ npm install --no-audit --no-fund
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.1-原包-文件名不变只换内容
+added 1 package in 141ms
+[exit 0]
+
+$ npm install --no-audit --no-fund ./vendor/lh199.123-vue-schema-admin-0.1.0-alpha.1.tgz
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.1-原包-文件名不变只换内容
+changed 1 package in 749ms
+[exit 0]
+
+$ npx vsa check
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.1-原包-文件名不变只换内容
+[vsa] 检查：1 个资源（供应商），未发现定义错误
+[exit 0]
+
+$ npx vsa build
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.1-原包-文件名不变只换内容
+[vsa] 构建前检查：1 个资源（供应商），未发现定义错误
+vite v8.4.3 building client environment for production...
+transforming...
+✓ 1604 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.18 kB │ gzip:   0.57 kB
+dist/assets/index-BcqpGMxA.css   86.80 kB │ gzip:  33.39 kB
+dist/assets/index-Dz7Mp5ML.js   449.97 kB │ gzip: 156.17 kB
+
+✓ built in 154ms
+[vsa] 构建完成：/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.1-原包-文件名不变只换内容/dist（部署路径 /admin/）
+[exit 0]
+
+$ npm install --no-audit --no-fund
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.4-候选包-换文件名
+added 60 packages in 3s
+[exit 0]
+
+$ npx vsa build
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.4-候选包-换文件名
+[vsa] 构建前检查：1 个资源（供应商），未发现定义错误
+vite v8.4.3 building client environment for production...
+transforming...
+✓ 1604 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.18 kB │ gzip:   0.57 kB
+dist/assets/index-D6iNFRI6.css   86.72 kB │ gzip:  33.37 kB
+dist/assets/index-DHsKhjqO.js   450.72 kB │ gzip: 156.15 kB
+
+✓ built in 525ms
+[vsa] 构建完成：/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.4-候选包-换文件名/dist（部署路径 /admin/）
+[exit 0]
+
+$ npm install --no-audit --no-fund
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.4-候选包-换文件名
+added 1 package, and changed 1 package in 618ms
+[exit 0]
+
+$ npx vsa check
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.4-候选包-换文件名
+[vsa] 检查：1 个资源（供应商），未发现定义错误
+[exit 0]
+
+$ npx vsa build
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.4-候选包-换文件名
+[vsa] 构建前检查：1 个资源（供应商），未发现定义错误
+vite v8.4.3 building client environment for production...
+transforming...
+✓ 1604 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.18 kB │ gzip:   0.57 kB
+dist/assets/index-BcqpGMxA.css   86.80 kB │ gzip:  33.39 kB
+dist/assets/index-Dz7Mp5ML.js   449.97 kB │ gzip: 156.17 kB
+
+✓ built in 163ms
+[vsa] 构建完成：/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.4-候选包-换文件名/dist（部署路径 /admin/）
+[exit 0]
+
+$ npm install --no-audit --no-fund
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.4-候选包-文件名不变只换内容
+added 60 packages in 3s
+[exit 0]
+
+$ npx vsa build
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.4-候选包-文件名不变只换内容
+[vsa] 构建前检查：1 个资源（供应商），未发现定义错误
+vite v8.4.3 building client environment for production...
+transforming...
+✓ 1604 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.18 kB │ gzip:   0.57 kB
+dist/assets/index-D6iNFRI6.css   86.72 kB │ gzip:  33.37 kB
+dist/assets/index-DHsKhjqO.js   450.72 kB │ gzip: 156.15 kB
+
+✓ built in 567ms
+[vsa] 构建完成：/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.4-候选包-文件名不变只换内容/dist（部署路径 /admin/）
+[exit 0]
+
+$ npm install --no-audit --no-fund
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.4-候选包-文件名不变只换内容
+added 1 package in 149ms
+[exit 0]
+
+$ npm install --no-audit --no-fund ./vendor/lh199.123-vue-schema-admin-0.1.0-alpha.1.tgz
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.4-候选包-文件名不变只换内容
+changed 1 package in 670ms
+[exit 0]
+
+$ npx vsa check
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.4-候选包-文件名不变只换内容
+[vsa] 检查：1 个资源（供应商），未发现定义错误
+[exit 0]
+
+$ npx vsa build
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.4-候选包-文件名不变只换内容
+[vsa] 构建前检查：1 个资源（供应商），未发现定义错误
+vite v8.4.3 building client environment for production...
+transforming...
+✓ 1604 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.18 kB │ gzip:   0.57 kB
+dist/assets/index-BcqpGMxA.css   86.80 kB │ gzip:  33.39 kB
+dist/assets/index-Dz7Mp5ML.js   449.97 kB │ gzip: 156.17 kB
+
+✓ built in 164ms
+[vsa] 构建完成：/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/T7.4-候选包-文件名不变只换内容/dist（部署路径 /admin/）
+[exit 0]
+
+$ pnpm install --no-frozen-lockfile
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Packages are cloned from the content-addressable store to the virtual store.
+  Content-addressable store is at: /Users/leon/Library/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +153
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 153, reused 152, downloaded 1, added 153, done
+
+dependencies:
++ @lh199.123/vue-schema-admin 0.1.0-alpha.1
++ element-plus 2.14.9
++ fastify 5.12.9
++ vue 3.5.47
++ vue-router 4.6.5
+
+devDependencies:
++ @types/node 24.19.5
++ @vitejs/plugin-vue 6.1.1
++ happy-dom 21.0.4
++ typescript 5.9.3
++ vite 8.4.3
++ vitest 5.1.2
++ vue-tsc 3.4.1
+
+Done in 755ms using pnpm v12.4.1
+[exit 0]
+
+$ pnpm ls --depth 0 --json
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm
+[
+  {
+    "name": "vue-schema-admin-demo",
+    "version": "0.0.0",
+    "path": "/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm",
+    "private": true,
+    "dependencies": {
+      "@lh199.123/vue-schema-admin": {
+        "from": "@lh199.123/vue-schema-admin",
+        "version": "0.1.0-alpha.1",
+        "resolved": "file:vendor/lh199.123-vue-schema-admin-0.1.0-alpha.1-t75.tgz",
+        "path": "/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm/node_modules/.pnpm/@lh199.123+vue-schema-admin@file+vendor+lh199.123-vue-schema-admin-0.1.0-alpha.1-t75.tg_d985e13eac8d006a2dd35426ef27d628/node_modules/@lh199.123/vue-schema-admin"
+      },
+      "element-plus": {
+        "from": "element-plus",
+        "version": "2.14.9",
+        "resolved": "https://registry.npmjs.org/element-plus/-/element-plus-2.14.9.tgz",
+        "path": "/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm/node_modules/.pnpm/element-plus@2.14.9_vue@3.5.47_typescript@5.9.3_/node_modules/element-plus"
+      },
+      "fastify": {
+        "from": "fastify",
+        "version": "5.12.9",
+        "resolved": "https://registry.npmjs.org/fastify/-/fastify-5.12.9.tgz",
+        "path": "/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm/node_modules/.pnpm/fastify@5.12.9/node_modules/fastify"
+      },
+      "vue": {
+        "from": "vue",
+        "version": "3.5.47",
+        "resolved": "https://registry.npmjs.org/vue/-/vue-3.5.47.tgz",
+        "path": "/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm/node_modules/.pnpm/vue@3.5.47_typescript@5.9.3/node_modules/vue"
+      },
+      "vue-router": {
+        "from": "vue-router",
+        "version": "4.6.5",
+        "resolved": "https://registry.npmjs.org/vue-router/-/vue-router-4.6.5.tgz",
+        "path": "/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm/node_modules/.pnpm/vue-router@4.6.5_vue@3.5.47_typescript@5.9.3_/node_modules/vue-router"
+      }
+    },
+    "devDependencies": {
+      "@types/node": {
+        "from": "@types/node",
+        "version": "24.19.5",
+        "resolved": "https://registry.npmjs.org/@types/node/-/node-24.19.5.tgz",
+        "path": "/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm/node_modules/.pnpm/@types+node@24.19.5/node_modules/@types/node"
+      },
+      "@vitejs/plugin-vue": {
+        "from": "@vitejs/plugin-vue",
+        "version": "6.1.1",
+        "resolved": "https://registry.npmjs.org/@vitejs/plugin-vue/-/plugin-vue-6.1.1.tgz",
+        "path": "/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm/node_modules/.pnpm/@vitejs+plugin-vue@6.1.1_vite@8.4.3_@types+node@24.19.5__vue@3.5.47_typescript@5.9.3_/node_modules/@vitejs/plugin-vue"
+      },
+      "happy-dom": {
+        "from": "happy-dom",
+        "version": "21.0.4",
+        "resolved": "https://registry.npmjs.org/happy-dom/-/happy-dom-21.0.4.tgz",
+        "path": "/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm/node_modules/.pnpm/happy-dom@21.0.4/node_modules/happy-dom"
+      },
+      "typescript": {
+        "from": "typescript",
+        "version": "5.9.3",
+        "resolved": "https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz",
+        "path": "/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm/node_modules/.pnpm/typescript@5.9.3/node_modules/typescript"
+      },
+      "vite": {
+        "from": "vite",
+        "version": "8.4.3",
+        "resolved": "https://registry.npmjs.org/vite/-/vite-8.4.3.tgz",
+        "path": "/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm/node_modules/.pnpm/vite@8.4.3_@types+node@24.19.5/node_modules/vite"
+      },
+      "vitest": {
+        "from": "vitest",
+        "version": "5.1.2",
+        "resolved": "https://registry.npmjs.org/vitest/-/vitest-5.1.2.tgz",
+        "path": "/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm/node_modules/.pnpm/vitest@5.1.2_@types+node@24.19.5_happy-dom@21.0.4_vite@8.4.3_@types+node@24.19.5_/node_modules/vitest"
+      },
+      "vue-tsc": {
+        "from": "vue-tsc",
+        "version": "3.4.1",
+        "resolved": "https://registry.npmjs.org/vue-tsc/-/vue-tsc-3.4.1.tgz",
+        "path": "/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm/node_modules/.pnpm/vue-tsc@3.4.1_typescript@5.9.3/node_modules/vue-tsc"
+      }
+    }
+  }
+]
+[exit 0]
+
+$ pnpm run check
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm
+[vsa] 检查：1 个资源（商品），未发现定义错误
+$ vsa check
+[exit 0]
+
+$ pnpm run typecheck
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm
+$ vue-tsc -p tsconfig.json && tsc -p tsconfig.server.json
+[exit 0]
+
+$ pnpm run build
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm
+[vsa] 构建前检查：1 个资源（商品），未发现定义错误
+vite v8.4.3 building client environment for production...
+transforming...
+✓ 1620 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.20 kB │ gzip:   0.59 kB
+dist/assets/index-D4EPD7z-.css   89.74 kB │ gzip:  33.31 kB
+dist/assets/index-hw9jAGRY.js   477.70 kB │ gzip: 164.45 kB
+
+✓ built in 593ms
+[vsa] 构建完成：/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm/dist（部署路径 /admin/）
+$ vsa build
+[exit 0]
+
+$ pnpm test
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm
+RUN  v5.1.2 /private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm
+
+ ✓ test/ui/entry.test.ts (5 tests) 4ms
+ ✓ test/server/faults.test.ts (2 tests) 2ms
+ ✓ test/server/k08.test.ts (24 tests) 6333ms
+   ✓ K08 · 结果未知与重启 (2)
+     ✓ 重启后库存、版本、计数、流水与回执一致；过程中没有重置数据 528ms
+ ✓ test/ui/k08.test.ts (13 tests) 4905ms
+   ✓ 调整库存面板 (3)
+     ✓ 预览后确认：12 → 9、版本 7 → 8，只提交一次，详情与流水同步 430ms
+     ✓ 调整后不能是负数：确认按钮不可用，也不发请求 340ms
+     ✓ 被明确拒绝（422）：显示服务端给的原因，不进入结果未确认，修改后可以重试 394ms
+   ✓ 版本冲突 (1)
+     ✓ 显示最新库存与版本，保留已填内容；按最新库存重新预览，期间不重复提交 476ms
+   ✓ 结果未确认 (4)
+     ✓ 连接被切断：标记结果尚未确认且不重放，按原操作标识核实成功，流水标注已核实 415ms
+     ✓ 选择稍后处理：提醒留在详情侧列，从侧列重新核实 452ms
+     ✓ 网关返回 502（上游断开被代理转成错误状态）：同样按结果未确认处理 420ms
+     ✓ 请求根本没有到达服务端：核实确认没有记录后，才允许用同一个操作标识重新提交 440ms
+   ✓ 权限与工作区 (3)
+     ✓ 主管：编辑时售价只读并写明所需能力，没有新建与删除入口 343ms
+   ✓ 小数和超限数量不能截断后提交 335ms
+   ✓ 成功响应缺失回执时保留待核实操作，换号或切区不展示 335ms
+
+ Test Files  4 passed (4)
+      Tests  44 passed (44)
+   Start at  11:21:30
+   Duration  8.23s (tests 77%, transform 18%, import 4%, environment 1%)
+
+$ vitest run
+[exit 0]
+
+$ npm install --no-audit --no-fund /Users/leon/Desktop/Vue-Schema-Admin-Workspace/vue-schema-admin/artifacts/lh199.123-vue-schema-admin-0.1.0-alpha.1.tgz vue@3.5.47 vue-router@4.6.5 element-plus@2.14.9
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/vite7
+added 47 packages in 2s
+[exit 0]
+
+$ npm install --no-audit --no-fund -D vite@vite@7.3.8 7.3.8 @vitejs/plugin-vue@6.1.1 typescript@5.9.3
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/vite7
+added 12 packages in 4s
+[exit 0]
+
+$ npx vsa check
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/vite7
+[vsa] 检查：3 个资源（商品、库存预警、供应商），当前项目 east；项目覆盖 east、south 均已检查，未发现定义错误
+[exit 0]
+
+$ npx vsa build
+/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/vite7
+[vsa] 构建前检查：3 个资源（商品、库存预警、供应商），当前项目 east；项目覆盖 east、south 均已检查，未发现定义错误
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 1635 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.18 kB │ gzip:   0.57 kB
+dist/assets/index-Cz7RDlW2.css   88.96 kB │ gzip:  33.77 kB
+dist/assets/index-BLBUEu4Z.js   476.57 kB │ gzip: 169.01 kB
+✓ built in 2.16s
+[vsa] 构建完成：/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/vite7/dist（部署路径 /admin/）
+[exit 0]

@@ -1,0 +1,48 @@
+候选包 /Users/leon/Desktop/Vue-Schema-Admin-Workspace/vue-schema-admin/artifacts/lh199.123-vue-schema-admin-0.1.0-alpha.1.tgz
+  SHA-256 b8238ea01b3dcc1ca794b054cd89ae69ef4b31b35765d7f6f30facb4609c1347
+通过  T7.1 原包 → 候选包（换文件名）：用旧包安装
+通过  T7.1 原包 → 候选包（换文件名）：升级前已安装内容与旧包一致：100 个文件
+通过  T7.1 原包 → 候选包（换文件名）：npm install
+通过  T7.1 原包 → 候选包（换文件名）：已安装内容与候选包逐文件一致，没有旧文件残留：103 个文件；不一致 0；多出 0
+通过  T7.1 原包 → 候选包（换文件名）：锁文件指向新包且 integrity 更新：file:vendor/lh199.123-vue-schema-admin-0.1.0-alpha.1-t75.tgz sha512-nBEDc2AuXWVNG…
+通过  T7.1 原包 → 候选包（换文件名）：升级后 vsa check：[vsa] 检查：1 个资源（供应商），未发现定义错误
+通过  T7.1 原包 → 候选包（换文件名）：升级后 vsa build
+通过  T7.1 原包 → 候选包（换文件名）：新旧包摘要不同：旧 4631a89d467f… 新 b8238ea01b3d…
+通过  T7.1 原包 → 候选包（文件名不变只换内容）：用旧包安装
+通过  T7.1 原包 → 候选包（文件名不变只换内容）：升级前已安装内容与旧包一致：100 个文件
+通过  T7.1 原包 → 候选包（文件名不变只换内容）：npm install
+通过  T7.1 原包 → 候选包（文件名不变只换内容）：只执行 npm install 时仍是旧包（npm 的已知行为）：103 个文件；不一致 41；多出 3；锁文件 integrity 未变
+通过  T7.1 原包 → 候选包（文件名不变只换内容）：显式 npm install ./vendor/lh199.123-vue-schema-admin-0.1.0-alpha.1.tgz 后已安装内容与锁文件都刷新：103 个文件；不一致 0；多出 0
+通过  T7.1 原包 → 候选包（文件名不变只换内容）：升级后 vsa check：[vsa] 检查：1 个资源（供应商），未发现定义错误
+通过  T7.1 原包 → 候选包（文件名不变只换内容）：升级后 vsa build
+通过  T7.1 原包 → 候选包（文件名不变只换内容）：新旧包摘要不同：旧 4631a89d467f… 新 b8238ea01b3d…
+通过  T7.4 候选包 → 候选包（换文件名）：用旧包安装
+通过  T7.4 候选包 → 候选包（换文件名）：升级前已安装内容与旧包一致：100 个文件
+通过  T7.4 候选包 → 候选包（换文件名）：npm install
+通过  T7.4 候选包 → 候选包（换文件名）：已安装内容与候选包逐文件一致，没有旧文件残留：103 个文件；不一致 0；多出 0
+通过  T7.4 候选包 → 候选包（换文件名）：锁文件指向新包且 integrity 更新：file:vendor/lh199.123-vue-schema-admin-0.1.0-alpha.1-t75.tgz sha512-nBEDc2AuXWVNG…
+通过  T7.4 候选包 → 候选包（换文件名）：升级后 vsa check：[vsa] 检查：1 个资源（供应商），未发现定义错误
+通过  T7.4 候选包 → 候选包（换文件名）：升级后 vsa build
+通过  T7.4 候选包 → 候选包（换文件名）：新旧包摘要不同：旧 ec6490c9a9d0… 新 b8238ea01b3d…
+通过  T7.4 候选包 → 候选包（文件名不变只换内容）：用旧包安装
+通过  T7.4 候选包 → 候选包（文件名不变只换内容）：升级前已安装内容与旧包一致：100 个文件
+通过  T7.4 候选包 → 候选包（文件名不变只换内容）：npm install
+通过  T7.4 候选包 → 候选包（文件名不变只换内容）：只执行 npm install 时仍是旧包（npm 的已知行为）：103 个文件；不一致 41；多出 3；锁文件 integrity 未变
+通过  T7.4 候选包 → 候选包（文件名不变只换内容）：显式 npm install ./vendor/lh199.123-vue-schema-admin-0.1.0-alpha.1.tgz 后已安装内容与锁文件都刷新：103 个文件；不一致 0；多出 0
+通过  T7.4 候选包 → 候选包（文件名不变只换内容）：升级后 vsa check：[vsa] 检查：1 个资源（供应商），未发现定义错误
+通过  T7.4 候选包 → 候选包（文件名不变只换内容）：升级后 vsa build
+通过  T7.4 候选包 → 候选包（文件名不变只换内容）：新旧包摘要不同：旧 ec6490c9a9d0… 新 b8238ea01b3d…
+通过  pnpm 安装 Demo：pnpm install：Done in 755ms using pnpm v12.4.1
+通过  pnpm 安装 Demo：依赖树顶层只有清单里的五个包：@lh199.123/vue-schema-admin、element-plus、fastify、vue、vue-router
+通过  pnpm 安装 Demo：框架包解析到项目内部（不是指向仓库外的软链）：/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm/node_modules/.pnpm/@lh199.123+vue-schema-admin@file+vendor+lh199.123-vue-schema-admin-0.1.0-alpha.1-t75.tg_d985e13eac8d006a2dd35426ef27d628/node_modules/@lh199.123/vue-schema-admin
+通过  pnpm 安装 Demo：已安装内容与候选包逐文件一致：103 个文件
+通过  pnpm 安装 Demo：pnpm run check：[vsa] 检查：1 个资源（商品），未发现定义错误
+通过  pnpm 安装 Demo：pnpm run typecheck
+通过  pnpm 安装 Demo：pnpm run build：[vsa] 构建完成：/private/var/folders/tj/2pycn58d2q96d6crb697zjxm0000gn/T/vsa-upgrade-b9CyYZ/demo-pnpm/dist（部署路径 /admin/）
+通过  pnpm 安装 Demo：pnpm test：      Tests  44 passed (44)
+通过  Vite 7：安装 vite@vite@7.3.8 7.3.8（实际 7.3.8）
+通过  Vite 7：vsa check：[vsa] 检查：3 个资源（商品、库存预警、供应商），当前项目 east；项目覆盖 east、south 均已检查，未发现定义错误
+通过  Vite 7：vsa build
+
+共 43 项：通过 43，失败 0
+F exit=0

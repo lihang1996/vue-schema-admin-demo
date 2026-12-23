@@ -214,6 +214,8 @@ export default class ProductService extends Service {
         at,
         requestId: meta.requestId,
       }
+      // 操作标识来自请求头，用户可控：用 defineProperty 写入，`__proto__` 这类键也只会落成普通自有属性，
+      // 不会被 Object.prototype 的继承属性吃掉（普通赋值 scope.operations['__proto__'] = … 会静默失败）。
       Object.defineProperty(scope.operations, meta.operation, { value: receipt, enumerable: true, writable: true, configurable: true })
       scope.ledger.push({
         id: `L-${String(scope.seq).padStart(4, '0')}`,

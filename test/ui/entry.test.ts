@@ -35,9 +35,24 @@ describe('应用入口', () => {
     expect(wiring).toContain("import.meta.glob('/app/api/*.ts', { eager: true })")
   })
 
-  it('构建产物存在时，页面引用的样式表包含实例根节点的设计令牌', () => {
+  it('登录页与前端代码约定相同：接口前缀、存储键与登录后的首页', () => {
+    // 登录页是静态文件，不经过打包，这几个值是手工抄过去的；这里守住它们与前端代码一致
+    const html = readFileSync('public/login.html', 'utf8')
+    const session = readFileSync('app/session.ts', 'utf8')
+    const contract = readFileSync('shared/contract.ts', 'utf8')
+    const config = readFileSync('config/config.default.ts', 'utf8')
+    expect(contract).toContain("export const API_BASE = '/api/'")
+    expect(html).toContain("fetch('/api/v1/auth/login'")
+    for (const key of ['vsa-demo.token', 'vsa-demo.workspace']) {
+      expect(html).toContain(`'${key}'`)
+      expect(session).toContain(`'${key}'`)
+    }
+    expect(config).toContain("base: '/admin/'")
+    expect(html).toContain("const HOME = '/admin/'")
+  })
+
+  it.skipIf(!exists('dist/index.html'))('构建产物存在时，页面引用的样式表包含实例根节点的设计令牌', () => {
     const html = 'dist/index.html'
-    if (!exists(html)) return
     const built = readFileSync(html, 'utf8')
     const css = /href="(\/admin\/assets\/[^"]+\.css)"/.exec(built)?.[1]
     if (!css) throw new Error('构建出的页面没有引用样式表')

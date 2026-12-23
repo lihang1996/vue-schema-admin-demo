@@ -1,5 +1,5 @@
 import { Controller, type RequestContext } from '@lh199.123/vue-schema-admin/server'
-import type { AdjustDirection, ProductStatus } from '../../shared/contract.ts'
+import { OPERATION_HEADER, type AdjustDirection, type ProductStatus } from '../../shared/contract.ts'
 import { authOf } from '../../server/identity.ts'
 import { integer, parseSort, parseStatuses, parseView, text } from '../../server/queries.ts'
 import type { PatchInput } from '../service/product.ts'
@@ -57,8 +57,8 @@ export default class ProductController extends Controller {
   /** 回执字段平铺返回（与查回执接口同一个形状），另带 replayed：首次成功 201，同一操作标识的重放 200。 */
   async adjust(ctx: RequestContext<{ readonly version: number; readonly direction: AdjustDirection; readonly quantity: number; readonly reason: string }>) {
     const auth = authOf(ctx)
-    const operation = text(ctx.headers, 'x-operation-id')
-    if (operation === null) throw new Error('调整库存缺少 x-operation-id 请求头')
+    const operation = text(ctx.headers, OPERATION_HEADER)
+    if (operation === null) throw new Error(`调整库存缺少 ${OPERATION_HEADER} 请求头`)
     const { version, direction, quantity, reason } = ctx.body
     const result = await this.service.product.adjust(auth, param(ctx, 'id'), { version, direction, quantity, reason }, { operation, requestId: ctx.requestId })
     ctx.status(result.replayed ? 200 : 201)

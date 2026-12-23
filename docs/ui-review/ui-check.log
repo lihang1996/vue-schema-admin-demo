@@ -1,0 +1,30 @@
+> test:ui
+> npm run build && node verify-ui.mjs
+
+
+> build
+> vue-tsc --noEmit && vite build
+
+vite v8.4.3 building client environment for production...
+transforming...
+✓ 1432 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                      0.44 kB │ gzip:  0.31 kB
+dist/assets/index-DwCXnyDQ.css       2.75 kB │ gzip:  1.09 kB
+dist/assets/Embedded-D2dlxumI.css   86.48 kB │ gzip: 33.43 kB
+dist/assets/Directory-BeNtu9z4.js    1.09 kB │ gzip:  0.68 kB
+dist/assets/model-CWXRMTup.js       38.61 kB │ gzip: 13.62 kB
+dist/assets/index-sOUzZGGa.js      112.15 kB │ gzip: 43.80 kB
+dist/assets/Embedded-BPhgEzpC.js   295.19 kB │ gzip: 99.51 kB
+
+✓ built in 232ms
+Chrome 159.0.8154.113
+1440 light 文字对比度 12.65 PASS
+1440 dark 文字对比度 13.12 PASS
+768 light 文字对比度 12.65 PASS
+768 dark 文字对比度 13.12 PASS
+390 light 文字对比度 12.65 PASS
+390 dark 文字对比度 13.12 PASS
+320 light 文字对比度 12.65 PASS
+320 dark 文字对比度 13.12 PASS

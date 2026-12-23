@@ -1,0 +1,17 @@
+320 light { scrollWidth: 320, intersects: false, heights: [ 44, 44, 44 ] }
+320 dark { scrollWidth: 320, intersects: false, heights: [ 44, 44, 44 ] }
+390 light { scrollWidth: 390, intersects: false, heights: [ 44, 44, 44 ] }
+390 dark { scrollWidth: 390, intersects: false, heights: [ 44, 44, 44 ] }
+768 light { scrollWidth: 768, intersects: false, heights: [ 42, 42, 40 ] }
+768 dark { scrollWidth: 768, intersects: false, heights: [ 42, 42, 40 ] }
+900 light { scrollWidth: 900, intersects: false, heights: [ 42, 42, 40 ] }
+900 dark { scrollWidth: 900, intersects: false, heights: [ 42, 42, 40 ] }
+901 light { scrollWidth: 901, intersects: false, heights: [ 42, 42, 40 ] }
+901 dark { scrollWidth: 901, intersects: false, heights: [ 42, 42, 40 ] }
+1120 light { scrollWidth: 1120, intersects: false, heights: [ 42, 42, 40 ] }
+1120 dark { scrollWidth: 1120, intersects: false, heights: [ 42, 42, 40 ] }
+1121 light { scrollWidth: 1121, intersects: false, heights: [ 42, 42, 40 ] }
+1121 dark { scrollWidth: 1121, intersects: false, heights: [ 42, 42, 40 ] }
+1440 light { scrollWidth: 1440, intersects: false, heights: [ 42, 42, 40 ] }
+1440 dark { scrollWidth: 1440, intersects: false, heights: [ 42, 42, 40 ] }
+PASS

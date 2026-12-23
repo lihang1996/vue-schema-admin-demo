@@ -6,7 +6,7 @@ import { WORKSPACE_HEADER, type AdjustmentReceipt, type AdjustDirection, type Le
  * 只在前端使用；放在 app/api/ 之外，避免被框架当成数据提供器收集。
  */
 
-export function isRecord(value: unknown): value is Record<string, unknown> {
+function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value)
 }
 

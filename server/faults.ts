@@ -1,4 +1,5 @@
 import type { FastifyInstance } from 'fastify'
+import { OPERATION_HEADER } from '../shared/contract.ts'
 
 /**
  * 故障注入（只在演示与验收时用）：库存调整落库之后切断连接，不返回响应。
@@ -15,9 +16,13 @@ export interface DemoFaults {
   readonly dropResponse: number
 }
 
-/** 解析环境变量 VSA_DEMO_FAULTS，只认 `drop-response:<次数>` 这一种写法；写错时报错而不是悄悄忽略。 */
-export function parseFaults(value: string | undefined): DemoFaults | null {
+/**
+ * 解析环境变量 VSA_DEMO_FAULTS，只认 `drop-response:<次数>` 这一种写法；写错时报错而不是悄悄忽略。
+ * env 是环境名（VSA_ENV）：生产环境拒绝开启故障注入，避免带着这个变量启动后响应被静默丢弃。
+ */
+export function parseFaults(value: string | undefined, env: string | undefined = process.env['VSA_ENV']): DemoFaults | null {
   if (value === undefined || value === '') return null
+  if (env === 'production') throw new Error(`环境 ${env} 不能开启故障注入：请去掉 VSA_DEMO_FAULTS`)
   const match = /^drop-response:(\d{1,3})$/.exec(value)
   if (!match) throw new Error(`VSA_DEMO_FAULTS 只支持 drop-response:<次数>，当前为 "${value}"`)
   return { dropResponse: Number(match[1]) }
@@ -32,7 +37,7 @@ export function armDropResponse(instance: FastifyInstance, fault: DropResponseFa
     if (fault.remaining <= 0 || request.method !== 'POST' || !request.url.endsWith('/adjustments')) return payload
     if (reply.statusCode < 200 || reply.statusCode >= 300) return payload
     fault.remaining -= 1
-    fault.dropped.push(String(request.headers['x-operation-id'] ?? ''))
+    fault.dropped.push(String(request.headers[OPERATION_HEADER] ?? ''))
     reply.hijack()
     reply.raw.destroy()
     return payload

@@ -105,6 +105,7 @@
 
       .brand__name {
         position: relative;
+        width: fit-content;
         margin: 0;
         font-size: 22px;
         font-weight: 700;
@@ -116,7 +117,7 @@
 
       .brand__lead {
         position: relative;
-        max-width: 36ch;
+        max-width: min(36ch, 300px);
         margin: 8px 0 0;
         color: rgba(242, 238, 232, 0.78);
       }
@@ -174,8 +175,9 @@
       }
 
       .field input:focus {
-        outline: 2px solid var(--primary);
-        outline-offset: 2px;
+        outline: 2px solid transparent;
+        border-color: var(--primary);
+        box-shadow: 0 0 0 1px var(--primary), 0 0 0 4px color-mix(in srgb, var(--primary) 16%, var(--surface));
       }
 
       .submit {
@@ -229,14 +231,36 @@
         padding: 2px 12px 2px 0;
       }
 
+      @media (max-width: 767px) {
+        .field input,
+        .submit {
+          height: 44px;
+        }
+      }
+
+      /* 窄栏把装饰图移到上方，保留独立的文字区域。 */
+      @media (max-width: 1120px) {
+        .brand__mark {
+          top: -52px;
+          right: -40px;
+          bottom: auto;
+          width: 172px;
+          height: 172px;
+        }
+
+        .brand {
+          padding-top: 144px;
+        }
+      }
+
       @media (max-width: 900px) {
         body {
           grid-template-columns: 1fr;
         }
 
         .brand {
-          height: 240px;
-          padding: 24px;
+          min-height: 240px;
+          padding: 144px 24px 24px;
         }
 
         .brand__cards {
@@ -329,6 +353,11 @@
             return
           }
           const body = await response.json()
+          // 接口返回令牌与默认工作区；形状不对时给出明确提示，不把无效内容当成凭证
+          if (typeof body.token !== 'string' || body.token === '' || typeof body.session?.workspace !== 'string') {
+            message.textContent = '登录接口返回的内容不完整，请联系维护者。'
+            return
+          }
           sessionStorage.setItem('vsa-demo.token', body.token)
           sessionStorage.setItem('vsa-demo.workspace', body.session.workspace)
           const target = URL.parse(next || HOME, location.origin)

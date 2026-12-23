@@ -302,3 +302,29 @@ it('成功响应缺失回执时保留待核实操作，换号或切区不展示'
   expect(operationHistory('u-operator', 'east').pendingFor('east', 'P-1001')).toHaveLength(0)
   expect(operationHistory('u-supervisor', 'south').pendingFor('south', 'P-1001')).toHaveLength(0)
 })
+
+it('调整库存的数量与原因声明必填，错误提示只在校验失败时关联', async () => {
+  const m = await mount({ path: '/admin/products/P-1001' })
+  await openAdjust(m)
+  const quantity = dialog()?.querySelector<HTMLInputElement>('input[type="number"]')
+  const reason = dialog()?.querySelector<HTMLInputElement>('input[type="text"]')
+  if (!quantity || !reason) throw new Error('缺少库存输入框')
+  for (const input of [quantity, reason]) {
+    expect(input.getAttribute('aria-required')).toBe('true')
+    expect(input.hasAttribute('aria-describedby')).toBe(false)
+  }
+  fillAdjust('3.5', '')
+  await settle()
+  const description = (el: HTMLInputElement) => document.getElementById(el.getAttribute('aria-describedby') ?? '')?.textContent
+  expect(description(quantity)).toContain('整数')
+  fillAdjust('3', '')
+  await settle()
+  expect(quantity.hasAttribute('aria-describedby')).toBe(false)
+  button('确认减少 3 件', dialog() ?? document)?.click()
+  await settle()
+  expect(description(reason)).toContain('请填写调整原因')
+  fillAdjust('3', '盘点')
+  await settle()
+  expect(reason.hasAttribute('aria-describedby')).toBe(false)
+  expect(posts(m, '/adjustments')).toHaveLength(0)
+})

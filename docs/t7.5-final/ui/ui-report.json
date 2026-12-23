@@ -1,0 +1,306 @@
+{
+  "browser": "159.0.8154.113",
+  "flagged": [],
+  "viewport": [
+    {
+      "viewport": "1440",
+      "scheme": "light",
+      "screen": "商品列表",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "1440",
+      "scheme": "light",
+      "screen": "筛选栏展开",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "1440",
+      "scheme": "light",
+      "screen": "商品详情",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "1440",
+      "scheme": "light",
+      "screen": "调整库存对话框",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "1440",
+      "scheme": "light",
+      "screen": "编辑抽屉",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "1440",
+      "scheme": "light",
+      "screen": "编辑抽屉的校验错误",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "1440",
+      "scheme": "dark",
+      "screen": "商品列表",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "1440",
+      "scheme": "dark",
+      "screen": "筛选栏展开",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "1440",
+      "scheme": "dark",
+      "screen": "商品详情",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "1440",
+      "scheme": "dark",
+      "screen": "调整库存对话框",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "1440",
+      "scheme": "dark",
+      "screen": "编辑抽屉",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "1440",
+      "scheme": "dark",
+      "screen": "编辑抽屉的校验错误",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "768",
+      "scheme": "light",
+      "screen": "商品列表",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "768",
+      "scheme": "light",
+      "screen": "筛选栏展开",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "768",
+      "scheme": "light",
+      "screen": "商品详情",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "768",
+      "scheme": "light",
+      "screen": "调整库存对话框",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "768",
+      "scheme": "light",
+      "screen": "编辑抽屉",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "768",
+      "scheme": "dark",
+      "screen": "商品列表",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "768",
+      "scheme": "dark",
+      "screen": "筛选栏展开",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "768",
+      "scheme": "dark",
+      "screen": "商品详情",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "768",
+      "scheme": "dark",
+      "screen": "调整库存对话框",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "768",
+      "scheme": "dark",
+      "screen": "编辑抽屉",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "390",
+      "scheme": "light",
+      "screen": "商品列表",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "390",
+      "scheme": "light",
+      "screen": "筛选栏展开",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "390",
+      "scheme": "light",
+      "screen": "商品详情",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "390",
+      "scheme": "light",
+      "screen": "调整库存对话框",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "390",
+      "scheme": "light",
+      "screen": "编辑抽屉",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "390",
+      "scheme": "dark",
+      "screen": "商品列表",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "390",
+      "scheme": "dark",
+      "screen": "筛选栏展开",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "390",
+      "scheme": "dark",
+      "screen": "商品详情",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "390",
+      "scheme": "dark",
+      "screen": "调整库存对话框",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    },
+    {
+      "viewport": "390",
+      "scheme": "dark",
+      "screen": "编辑抽屉",
+      "overflow": 0,
+      "beyond": [],
+      "unnamed": []
+    }
+  ],
+  "keyboard": [
+    {
+      "name": "页签方向键：ArrowRight 切到第二个页签并移动焦点",
+      "ok": true,
+      "detail": "view=stock-check"
+    },
+    {
+      "name": "页签方向键：Home 回到第一个页签",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "页签通过 aria-controls 指向存在的 tabpanel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回车打开编辑抽屉，焦点进入第一个可编辑项",
+      "ok": true,
+      "detail": "焦点在 form_8687fe3d7519-name"
+    },
+    {
+      "name": "Tab 键在抽屉内循环，不会跑到页面后面",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Esc 关闭抽屉后焦点回到触发行内的编辑按钮",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "有未保存更改时 Esc 弹出确认，而不是直接关闭",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "选择继续编辑后抽屉仍在，草稿保留",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "aria": "- navigation \"主导航\":\n  - img \"零售后台 · Vue Schema Admin Demo\"\n  - link \"商品\":\n    - /url: /admin/products\n- main:\n  - region \"商品\":\n    - text: 华东 · 商品\n    - heading \"商品\" [level=1]\n    - text: 共 8 条\n    - button \"刷新\"\n    - button \"新建商品\"\n    - tablist \"视图\":\n      - tab \"商品 8\" [selected]\n      - tab \"库存巡检\"\n    - button \"筛选\"\n    - tabpanel \"商品 8\":\n      - table:\n        - rowgroup:\n          - row \"编号 商品名称 分类 售价，未排序，点击升序排列 库存，未排序，点击升序排列 状态 更新于，未排序，点击升序排列 操作\":\n            - columnheader \"编号\"\n            - columnheader \"商品名称\"\n            - columnheader \"分类\"\n            - columnheader \"售价，未排序，点击升序排列\":\n              - button \"售价，未排序，点击升序排列\": 售价\n            - columnheader \"库存，未排序，点击升序排列\":\n              - button \"库存，未排序，点击升序排列\": 库存\n            - columnheader \"状态\"\n            - columnheader \"更新于，未排序，点击升序排列\":\n              - button \"更新于，未排序，点击升序排列\": 更新于\n            - columnheader \"操作\"\n      - table:\n        - rowgroup:\n          - row \"P-1001 有机燕麦片 500g 谷物早餐 ¥49.90 12 启用 2026/12/18 09:42 编辑 有机燕麦片 500g 启用 有机燕麦片 500g 停用 有机燕麦片 500g 删除 有机燕麦片 500g\":\n            - cell \"P-1001\"\n            - cell \"有机燕麦片 500g\":\n              - button \"有机燕麦片 500g\"\n            - cell \"谷物早餐\"\n            - cell \"¥49.90\"\n            - cell \"12\"\n            - cell \"启用\"\n            - cell \"2026/12/18 09:42\"\n            - cell \"编辑 有机燕麦片 500g 启用 有机燕麦片 500g 停用 有机燕麦片 500g 删除 有机燕麦片 500g\":\n              - button \"编辑 有机燕麦片 500g\": 编辑\n              - button \"启用 有机燕麦片 500g\": 启用\n              - button \"停用 有机燕麦片 500g\": 停用\n              - button \"删除 有机燕麦片 500g\": 删除\n          - row \"P-1002 冷萃咖啡液 12 支装 饮品 ¥89.10 86 启用 2026/12/18 09:42 编辑 冷萃咖啡液 12 支装 启用 冷萃咖啡液 12 支装 停用 冷萃咖啡液 12 支装 删除 冷萃咖啡液 12 支装\":\n            - cell \"P-1002\"\n            - cell \"冷萃咖啡液 12 支装\":\n              - button \"冷萃咖啡液 12 支装\"\n            - cell \"饮品\"\n            - cell \"¥89.10\"\n            - cell \"86\"\n            - cell \"启用\"\n            - cell \"2026/12/18 09:42\"\n            - cell \"编辑 冷萃咖啡液 12 支装 启用 冷萃咖啡液 12 支装 停用 冷萃咖啡液 12 支装 删除 冷萃咖啡液 12 支装\":\n              - button \"编辑 冷萃咖啡液 12 支装\": 编辑\n              - button \"启用 冷萃咖啡液 12 支装\": 启用\n              - button \"停用 冷萃咖啡液 12 支装\": 停用\n              - button \"删除 冷萃咖啡液 12 支装\": 删除\n          - row \"P-1003 北海道风味牛乳吐司 烘焙 ¥27.00 0 已停用 2026/12/18 09:42 编辑 北海道风味牛乳吐司 启用 北海道风味牛乳吐司 停用 北海道风味牛乳吐司 删除 北海道风味牛乳吐司\":\n            - cell \"P-1003\"\n            - cell \"北海道风味牛乳吐司\":\n              - button \"北海道风味牛乳吐司\"\n            - cell \"烘焙\"\n            - cell \"¥27.00\"\n            - cell \"0\"\n            - cell \"已停用\"\n            - cell \"2026/12/18 09:42\"\n            - cell \"编辑 北海道风味牛乳吐司 启用 北海道风味牛乳吐司 停用 北海道风味牛乳吐司 删除 北海道风味牛乳吐司\":\n              - button \"编辑 北海道风味牛乳吐司\": 编辑\n              - button \"启用 北海道风味牛乳吐司\": 启用\n              - button \"停用 北海道风味牛乳吐司\": 停用\n              - button \"删除 北海道风味牛乳吐司\": 删除\n          - row \"P-1004 无糖气泡水 柠檬味 330ml×24 饮品 ¥72.30 240 启用 2026/12/18 09:42 编辑 无糖气泡水 柠檬味 330ml×24 启用 无糖气泡水 柠檬味 330ml×24 停用 无糖气泡水 柠檬味 330ml×24 删除 无糖气泡水 柠檬味 330ml×24\":\n            - cell \"P-1004\"\n            - cell \"无糖气泡水 柠檬味 330ml×24\":\n              - button \"无糖气泡水 柠檬味 330ml×24\"\n            - cell \"饮品\"\n            - cell \"¥72.30\"\n            - cell \"240\"\n            - cell \"启用\"\n            - cell \"2026/12/18 09:42\"\n            - cell \"编辑 无糖气泡水 柠檬味 330ml×24 启用 无糖气泡水 柠檬味 330ml×24 停用 无糖气泡水 柠檬味 330ml×24 删除 无糖气泡水 柠檬味 330ml×24\":\n              - button \"编辑 无糖气泡水 柠檬味 330ml×24\": 编辑\n              - button \"启用 无糖气泡水 柠檬味 330ml×24\": 启用\n              - button \"停用 无糖气泡水 柠檬味 330ml×24\": 停用\n              - button \"删除 无糖气泡水 柠檬味 330ml×24\": 删除\n          - row \"P-1005 手冲挂耳咖啡 10 片 饮品 ¥40.30 31 启用 2026/12/18 09:42 编辑 手冲挂耳咖啡 10 片 启用 手冲挂耳咖啡 10 片 停用 手冲挂耳咖啡 10 片 删除 手冲挂耳咖啡 10 片\":\n            - cell \"P-1005\"\n            - cell \"手冲挂耳咖啡 10 片\":\n              - button \"手冲挂耳咖啡 10 片\"\n            - cell \"饮品\"\n            - cell \"¥40.30\"\n            - cell \"31\"\n            - cell \"启用\"\n            - cell \"2026/12/18 09:42\"\n            - cell \"编辑 手冲挂耳咖啡 10 片 启用 手冲挂耳咖啡 10 片 停用 手冲挂耳咖啡 10 片 删除 手冲挂耳咖啡 10 片\":\n              - button \"编辑 手冲挂耳咖啡 10 片\": 编辑\n              - button \"启用 手冲挂耳咖啡 10 片\": 启用\n              - button \"停用 手冲挂耳咖啡 10 片\": 停用\n              - button \"删除 手冲挂耳咖啡 10 片\": 删除\n          - row \"P-1006 每日坚果 25g×30 零食 ¥129.50 64 启用 2026/12/18 09:42 编辑 每日坚果 25g×30 启用 每日坚果 25g×30 停用 每日坚果 25g×30 删除 每日坚果 25g×30\":\n            - cell \"P-1006\"\n            - cell \"每日坚果 25g×30\":\n              - button \"每日坚果 25g×30\"\n            - cell \"零食\"\n            - cell \"¥129.50\"\n            - cell \"64\"\n            - cell \"启用\"\n            - cell \"2026/12/18 09:42\"\n            - cell \"编辑 每日坚果 25g×30 启用 每日坚果 25g×30 停用 每日坚果 25g×30 删除 每日坚果 25g×30\":\n              - button \"编辑 每日坚果 25g×30\": 编辑\n              - button \"启用 每日坚果 25g×30\": 启用\n              - button \"停用 每日坚果 25g×30\": 停用\n              - button \"删除 每日坚果 25g×30\": 删除\n          - row \"P-1007 有机鸡蛋 30 枚 生鲜 ¥46.40 9 草稿 2026/12/18 09:42 编辑 有机鸡蛋 30 枚 启用 有机鸡蛋 30 枚 停用 有机鸡蛋 30 枚 删除 有机鸡蛋 30 枚\":\n            - cell \"P-1007\"\n            - cell \"有机鸡蛋 30 枚\":\n              - button \"有机鸡蛋 30 枚\"\n            - cell \"生鲜\"\n            - cell \"¥46.40\"\n            - cell \"9\"\n            - cell \"草稿\"\n            - cell \"2026/12/18 09:42\"\n            - cell \"编辑 有机鸡蛋 30 枚 启用 有机鸡蛋 30 枚 停用 有机鸡蛋 30 枚 删除 有机鸡蛋 30 枚\":\n              - button \"编辑 有机鸡蛋 30 枚\": 编辑\n              - button \"启用 有机鸡蛋 30 枚\": 启用\n              - button \"停用 有机鸡蛋 30 枚\": 停用\n              - button \"删除 有机鸡蛋 30 枚\": 删除\n          - row \"P-1008 低脂希腊酸奶 100g×6 乳品 ¥33.60 150 启用 2026/12/18 09:42 编辑 低脂希腊酸奶 100g×6 启用 低脂希腊酸奶 100g×6 停用 低脂希腊酸奶 100g×6 删除 低脂希腊酸奶 100g×6\":\n            - cell \"P-1008\"\n            - cell \"低脂希腊酸奶 100g×6\":\n              - button \"低脂希腊酸奶 100g×6\"\n            - cell \"乳品\"\n            - cell \"¥33.60\"\n            - cell \"150\"\n            - cell \"启用\"\n            - cell \"2026/12/18 09:42\"\n            - cell \"编辑 低脂希腊酸奶 100g×6 启用 低脂希腊酸奶 100g×6 停用 低脂希腊酸奶 100g×6 删除 低脂希腊酸奶 100g×6\":\n              - button \"编辑 低脂希腊酸奶 100g×6\": 编辑\n              - button \"启用 低脂希腊酸奶 100g×6\": 启用\n              - button \"停用 低脂希腊酸奶 100g×6\": 停用\n              - button \"删除 低脂希腊酸奶 100g×6\": 删除\n      - text: 第 1–8 条，共 8 条，1 页\n      - navigation \"分页\":\n        - button \"← 上一页\" [disabled]\n        - button \"第 1 页\": \"1\"\n        - button \"下一页 →\" [disabled]",
+  "errors": []
+}

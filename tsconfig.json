@@ -8,7 +8,6 @@
     "app/main.ts",
     "app/api/**/*.ts",
     "app/panels/**/*.vue",
-    "app/pages/**/*.ts",
     "app/session.ts",
     "app/lib/**/*.ts",
     "model/**/*.ts",

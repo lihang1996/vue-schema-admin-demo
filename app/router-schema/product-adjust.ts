@@ -1,4 +1,5 @@
 import { defineRouteSchema } from '@lh199.123/vue-schema-admin/server'
+import { OPERATION_HEADER } from '../../shared/contract.ts'
 import { QUANTITY, REASON, VERSION } from '../../server/schema-parts.ts'
 
 /**
@@ -8,8 +9,8 @@ import { QUANTITY, REASON, VERSION } from '../../server/schema-parts.ts'
 export default defineRouteSchema({
   headers: {
     type: 'object',
-    required: ['x-operation-id'],
-    properties: { 'x-operation-id': { type: 'string', minLength: 8, maxLength: 128 } },
+    required: [OPERATION_HEADER],
+    properties: { [OPERATION_HEADER]: { type: 'string', minLength: 8, maxLength: 128 } },
   },
   body: {
     type: 'object',

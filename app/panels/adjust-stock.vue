@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, reactive, ref } from 'vue'
+import { computed, reactive, ref, useId } from 'vue'
 import { PanelFooter, RequestError, usePanel } from '@lh199.123/vue-schema-admin/pages'
 import { STOCK_CHECK, type AdjustmentReceipt, type AdjustmentRequest, type AdjustDirection, type Product } from '../../shared/contract.ts'
 import { call, receiptOf, workspaceHeaders } from '../lib/api.ts'
@@ -16,6 +16,7 @@ import StockBar from './stock-bar.vue'
  */
 defineProps<{ resourceId: string; recordId: string | null }>()
 
+const fieldId = useId()
 const panel = usePanel<Product>()
 const { forgetPending, markVerified, rememberPending } = operationHistory(panel.session.state.user?.id ?? '', panel.session.state.workspace?.id ?? '')
 
@@ -181,21 +182,21 @@ function settle(receipt: AdjustmentReceipt, message: string): void {
       <fieldset class="adjust__field" :disabled="busy">
         <legend class="vsa-field__label">方向</legend>
         <div class="vsa-segment" role="radiogroup" aria-label="调整方向">
-          <label class="vsa-choice" :class="{ 'is-on': form.direction === 'decrease' }"><input v-model="form.direction" type="radio" name="adjust-direction" value="decrease" />减少</label>
-          <label class="vsa-choice" :class="{ 'is-on': form.direction === 'increase' }"><input v-model="form.direction" type="radio" name="adjust-direction" value="increase" />增加</label>
+          <label class="vsa-choice" :class="{ 'is-on': form.direction === 'decrease' }"><input v-model="form.direction" type="radio" :name="`${fieldId}-direction`" value="decrease" />减少</label>
+          <label class="vsa-choice" :class="{ 'is-on': form.direction === 'increase' }"><input v-model="form.direction" type="radio" :name="`${fieldId}-direction`" value="increase" />增加</label>
         </div>
       </fieldset>
 
       <label class="vsa-field adjust__field">
         <span class="vsa-field__label">数量<span class="vsa-field__required" aria-hidden="true">*</span></span>
-        <input v-model="form.quantity" class="vsa-input vsa-num" type="number" inputmode="numeric" min="1" step="1" placeholder="例如 3" :disabled="busy" :aria-invalid="quantityError !== null" aria-describedby="adjust-quantity-error" />
-        <span v-if="quantityError" id="adjust-quantity-error" class="vsa-field__error">{{ quantityError }}</span>
+        <input v-model="form.quantity" class="vsa-input vsa-num" type="number" inputmode="numeric" min="1" step="1" placeholder="例如 3" :disabled="busy" :aria-invalid="quantityError !== null" aria-required="true" :aria-describedby="quantityError ? `${fieldId}-quantity-error` : undefined" />
+        <span v-if="quantityError" :id="`${fieldId}-quantity-error`" class="vsa-field__error">{{ quantityError }}</span>
       </label>
 
       <label class="vsa-field adjust__field">
         <span class="vsa-field__label">原因<span class="vsa-field__required" aria-hidden="true">*</span></span>
-        <input v-model="form.reason" class="vsa-input" type="text" maxlength="200" placeholder="例如：临期促销、盘点差异" :disabled="busy" :aria-invalid="reasonError !== null" aria-describedby="adjust-reason-error" />
-        <span v-if="reasonError" id="adjust-reason-error" class="vsa-field__error">{{ reasonError }}</span>
+        <input v-model="form.reason" class="vsa-input" type="text" maxlength="200" placeholder="例如：临期促销、盘点差异" :disabled="busy" :aria-invalid="reasonError !== null" aria-required="true" :aria-describedby="reasonError ? `${fieldId}-reason-error` : undefined" />
+        <span v-if="reasonError" :id="`${fieldId}-reason-error`" class="vsa-field__error">{{ reasonError }}</span>
       </label>
 
       <div class="adjust__preview" aria-live="polite">
@@ -268,6 +269,11 @@ function settle(receipt: AdjustmentReceipt, message: string): void {
   margin: 0;
   padding: 0;
   border: 0;
+}
+
+.adjust__field legend {
+  padding: 0;
+  margin-bottom: 6px;
 }
 
 .adjust__notice {

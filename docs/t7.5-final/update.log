@@ -1,0 +1,30 @@
+候选包 SHA-256 1b34da8ee25de2fc2536a9eb292cffebd7fe201d55f4c4487028064457b438b3
+$ cp 候选包到 vendor/lh199.123-vue-schema-admin-0.1.0-alpha.1-t75.tgz（同名替换）
+$ npm install ./vendor/lh199.123-vue-schema-admin-0.1.0-alpha.1-t75.tgz（显式安装路径，刷新锁文件）
+
+changed 1 package in 11s
+$ (cd crm && npm install ../vendor/lh199.123-vue-schema-admin-0.1.0-alpha.1-t75.tgz)
+
+changed 1 package in 1s
+$ npm run check:isolation
+通过  仓库里有 package-lock.json
+通过  锁文件里只有一个框架包，清单与锁文件都指向 vendor/ 里的同一个 tgz
+通过  tgz 的 SHA-512 与锁文件 integrity 一致
+        vendor/lh199.123-vue-schema-admin-0.1.0-alpha.1-t75.tgz  201950 字节  SHA-256 1b34da8ee25de2fc2536a9eb292cffebd7fe201d55f4c4487028064457b438b3
+通过  框架包是 node_modules 里的真实目录，不经过软链，也不在仓库外
+通过  已安装的框架包与 vendor tgz 逐文件一致
+通过  依赖树里 vue、vue-router、element-plus 各一份
+通过  依赖树里的 fastify 与清单一致（只在接入接口服务时安装）
+通过  node_modules 里的软链都是仓库内的相对链接
+通过  公开入口与样式从项目根目录都解析到已安装的框架包
+通过  vsa 从框架包目录向上能找到 vue、vue-router、element-plus、vite 与 Vue 插件
+通过  清单、锁文件、tsconfig 与源码里没有 link:、workspace:、绝对路径或指向框架源码的写法
+通过  源码只从公开入口导入框架，不深入包内部
+通过  浏览器侧代码不引入服务端入口、Fastify、Node 模块或服务端文件；服务端代码不引入页面入口、样式或浏览器侧文件
+通过  没有路径别名，也没有 vite.config.*（vsa 使用框架生成的配置）
+通过  框架包与构建产物里没有本机绝对路径（没有把源码路径带进来）
+通过  构建页面引用的脚本与样式都在 dist/ 里，样式挂在 .vsa-app 上并带设计令牌，没有全局规则
+通过  浏览器产物里没有服务端配置、口令摘要或签名代码
+
+接入约束检查：17 项，全部通过
+exit=0
