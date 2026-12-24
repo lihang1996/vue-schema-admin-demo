@@ -24,9 +24,12 @@
 import { ref, watch } from 'vue'
 
 const props = defineProps({ schemaKey: String, schema: Object, model: Array })
+const emit = defineEmits(['change'])
 const name = ref('dateRange')
 // 当前的值
 const value = ref([])
+// 值变了告诉表单
+watch(value, (dates) => emit('change', { key: props.schemaKey, value: dates }))
 // 错误提示，空就是没错
 const tips = ref('')
 // 编辑时填上原来的日期

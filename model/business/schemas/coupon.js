@@ -34,13 +34,22 @@ module.exports = {
         createFormOption: { comType: 'inputNumber', precision: 2, placeholder: '订单满多少元可用' },
         editFormOption: { comType: 'inputNumber', precision: 2 },
       },
-      value: {
+      // 选了满减才填减多少，选了折扣才填打几折
+      reduce: {
         type: 'number',
-        label: '减免/折扣',
+        label: '减免金额',
         minimum: 0.1,
         maximum: 99999,
-        createFormOption: { comType: 'inputNumber', placeholder: '满减填元，折扣填折数，如 8.5' },
-        editFormOption: { comType: 'inputNumber' },
+        createFormOption: { comType: 'inputNumber', precision: 2, placeholder: '减多少元', visibleWhen: { field: 'type', value: 'amount' } },
+        editFormOption: { comType: 'inputNumber', precision: 2, visibleWhen: { field: 'type', value: 'amount' } },
+      },
+      discount: {
+        type: 'number',
+        label: '折扣',
+        minimum: 0.1,
+        maximum: 9.9,
+        createFormOption: { comType: 'inputNumber', precision: 1, placeholder: '打几折，如 8.5', visibleWhen: { field: 'type', value: 'discount' } },
+        editFormOption: { comType: 'inputNumber', precision: 1, visibleWhen: { field: 'type', value: 'discount' } },
       },
       total: {
         type: 'integer',
@@ -70,7 +79,7 @@ module.exports = {
         searchOption: { comType: 'select', enumList: withAll(PERIOD_STATUS), default: 'all' },
       },
     },
-    required: ['coupon_name', 'type', 'threshold', 'value', 'total', 'valid_period'],
+    required: ['coupon_name', 'type', 'threshold', 'reduce', 'discount', 'total', 'valid_period'],
   },
   tableConfig: {
     headerButtons: [

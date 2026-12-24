@@ -29,7 +29,7 @@ const RESOURCES = {
   client: { id: 'client_id', like: ['nickname'], equal: ['level'], time: 'last_order_time' },
   coupon: {
     id: 'coupon_id', like: ['coupon_name'], equal: ['type', 'status'],
-    view: (row) => ({ ...withPeriod(row), benefit: `满 ${row.threshold} 元${row.type === 'amount' ? `减 ${row.value} 元` : `打 ${row.value} 折`}` }),
+    view: (row) => ({ ...withPeriod(row), benefit: `满 ${row.threshold} 元${row.type === 'amount' ? `减 ${row.reduce} 元` : `打 ${row.discount} 折`}` }),
     create: () => ({ coupon_id: `CP${Date.now() % 1000000}`, received: 0, used: 0 }),
   },
   flash_sale: { id: 'flash_id', like: ['product_name'], equal: ['status'], view: withPeriod },

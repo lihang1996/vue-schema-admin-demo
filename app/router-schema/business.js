@@ -14,9 +14,17 @@ module.exports = {
     put: { body: { type: 'object', properties: { product_id: { type: 'string' }, ...product }, required: ['product_id'] } },
     delete: { body: { type: 'object', properties: { product_id: { type: 'string' } }, required: ['product_id'] } },
   },
-  // 优惠券，这几项必填
+  // 优惠券，满减要填减免金额，折扣要填打几折
   '/api/proj/coupon': {
-    post: { body: { type: 'object', required: ['coupon_name', 'type', 'threshold', 'value', 'total', 'valid_period'] } },
+    post: {
+      body: {
+        type: 'object',
+        required: ['coupon_name', 'type', 'threshold', 'total', 'valid_period'],
+        if: { properties: { type: { const: 'amount' } } },
+        then: { required: ['reduce'] },
+        else: { required: ['discount'] },
+      },
+    },
   },
   // 发货，运单号是 8～20 位字母或数字
   '/api/proj/order/ship': {

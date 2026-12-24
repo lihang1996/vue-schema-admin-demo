@@ -137,8 +137,9 @@ function createShop(shopKey) {
 
   // 距今天几天的日期，负数是过去
   const day = (offset) => formatDate(today + offset * DAY)
+  // value 是减多少元或者打几折，看类型
   const coupon = (id, coupon_name, type, threshold, value, total, received, used, from, to) => ({
-    coupon_id: `CP${id}`, coupon_name, type, threshold, value, total, received, used, valid_period: [day(from), day(to)],
+    coupon_id: `CP${id}`, coupon_name, type, threshold, [type === 'amount' ? 'reduce' : 'discount']: value, total, received, used, valid_period: [day(from), day(to)],
   })
   // 优惠券
   const coupons = [
