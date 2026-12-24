@@ -1,0 +1,42 @@
+{
+  "name": "@lh199.123/elpis-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "多店铺电商运营后台，基于 elpis 搭建的示例项目",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lihang1996/vue-schema-admin-demo.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev:fe": "node build.js local",
+    "dev": "NODE_ENV=local nodemon serve.js",
+    "build": "node build.js prod",
+    "start": "NODE_ENV=production node serve.js",
+    "beta": "NODE_ENV=beta node serve.js"
+  },
+  "nodemonConfig": {
+    "watch": [
+      "app",
+      "config",
+      "mock",
+      "model",
+      "serve.js"
+    ],
+    "ignore": [
+      "app/pages",
+      "app/public"
+    ],
+    "ext": "js"
+  },
+  "dependencies": {
+    "@lh199.123/elpis": "file:../vue-schema-admin",
+    "echarts": "^5.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
